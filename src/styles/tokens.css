@@ -1,0 +1,77 @@
+/* Tokens JC Capital — v0.002, tema claro.
+   Contraste mínimo de 4.5:1 para texto. Dourado só em peso >= 500 ou tamanho >= 18px. */
+
+:root {
+  /* superfícies */
+  --page: #f7f5f0;
+  --surface: #ffffff;
+  --surface-2: #f1eee7;
+  --surface-3: #e8e3d8;
+  --shell: #fbfaf7;
+
+  /* texto */
+  --ink: #1a1a17;
+  --ink-soft: #45423b;
+  --muted: #6b675d;
+  --muted-2: #756f61;
+
+  /* marca */
+  --accent: #806026;
+  --accent-2: #9a7736;
+  --accent-3: #6b4f1d;
+  --accent-4: #8a7355;
+  --accent-tint: #efe6d2;
+  --accent-tint-2: #e3d5b8;
+
+  /* estados */
+  --line: rgba(26, 26, 23, 0.14);
+  --line-soft: rgba(26, 26, 23, 0.08);
+  --danger: #a63d2a;
+  --danger-tint: #f6e3de;
+  --success: #2f6b4f;
+  --success-tint: #e2efe8;
+
+  /* tipografia */
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --fs-micro: 0.66rem;
+  --fs-small: 0.8rem;
+  --fs-body: 0.94rem;
+  --fs-lede: 1.06rem;
+  --fs-h2: clamp(1.4rem, 1.1rem + 1vw, 1.9rem);
+  --fs-h1: clamp(1.8rem, 1.3rem + 1.8vw, 2.6rem);
+
+  /* layout */
+  --gutter: clamp(20px, 3vw, 44px);
+  --maxw: 1440px;
+
+  /* movimento */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 0.18s;
+  --t-med: 0.3s;
+
+  /* raio */
+  --r-sm: 2px;
+  --r-md: 4px;
+  --r-pill: 100px;
+}
+
+body {
+  font-family: var(--sans);
+  font-size: var(--fs-body);
+  font-weight: 400;
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--page);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Logo branco do site vira preto no tema claro */
+.logo-dark {
+  filter: brightness(0) saturate(100%);
+}
+
+.eyebrow {
+  color: var(--accent);
+}
